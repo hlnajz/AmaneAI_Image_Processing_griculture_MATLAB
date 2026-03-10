@@ -14,7 +14,7 @@ AmaneAI is an AI-driven IoT solution designed to optimize water usage in the Gue
 note: this picture was taken in Agadir
 
 ### MATLAB Analysis Dashboard
-![MATLAB Analysis Screenshot](screenshot.png) 
+![MATLAB Analysis Screenshot](output.png) 
 *Automated Field Segmentation, Health Mapping (VARI), and Targeted Irrigation Map.*
 
 ## 🚀 Features
