@@ -1,4 +1,4 @@
-% AmaneAI: Agricultural Intelligence
+% AmaneAI: Agricultural Intelligence by hamza labbaalli
 % Version 3.0 - Maximum Compatibility & Full Feature Set
 % -----------------------------------------------------------------------
 
