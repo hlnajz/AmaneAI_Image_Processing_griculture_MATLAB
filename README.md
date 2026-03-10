@@ -1,7 +1,7 @@
 # AmaneAI: Drone-Based Precision Agriculture & Smart Irrigation 🛰️💧
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" width="100" alt="MATLAB Logo">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" width="60" alt="MATLAB Logo">
 </p>
 
 AmaneAI is an AI-driven IoT solution designed to optimize water usage in the Guelmim-Oued Noun region of Morocco. This repository contains the MATLAB core logic for processing drone aerial imagery to detect crop health and water stress.
@@ -9,13 +9,18 @@ AmaneAI is an AI-driven IoT solution designed to optimize water usage in the Gue
 ## 📸 Project Visuals
 
 ### Original Drone Capture
-![Original Crop Image](farm_drone.jpg)
-*High-resolution aerial view used for data extraction.*
-note: this picture was taken in Agadir
+<p align="center">
+  <img src="farm_drone.jpg" width="350" alt="Original Crop Image">
+  <br>
+  <i>High-resolution aerial view (Location: Agadir, Morocco).</i>
+</p>
 
 ### MATLAB Analysis Dashboard
-![MATLAB Analysis Screenshot](output.png) 
-*Automated Field Segmentation, Health Mapping (VARI), and Targeted Irrigation Map.*
+<p align="center">
+  <img src="output.png" width="700" alt="MATLAB Analysis Screenshot">
+  <br>
+  <i>Automated Field Segmentation, Health Mapping (VARI), and Targeted Irrigation Map.</i>
+</p>
 
 ## 🚀 Features
 - **Land Classification:** Uses K-Means Clustering to segment crops, soil, and infrastructure.
